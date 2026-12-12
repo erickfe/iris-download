@@ -1,0 +1,82 @@
+# Guia da Íris 1.1
+
+## 1. Instalação
+1. Baixe **Iris-1.1.0-Portatil.exe** em *Releases* e guarde numa pasta (ex.: Documentos). Não precisa instalar.
+2. Dê dois cliques no arquivo. O Windows pode mostrar **"O Windows protegeu o computador"** (o instalador ainda não tem assinatura digital): clique em **Mais informações → Executar assim mesmo**.
+3. A Íris abre e inicia junto com o Windows (dá para desligar em Configurações).
+
+> Se o **Controle Inteligente de Aplicativos** do Windows 11 bloquear a instalação, ele precisa estar desligado (Segurança do Windows → Controle de aplicativos e navegador).
+
+## 2. Primeira configuração (2 minutos)
+Na primeira vez abre a tela de **Boas-vindas**, em 3 passos:
+1. **Como quer ser chamado:** "senhor", "senhora" ou pelo nome.
+2. **Qual inteligência (IA) usar.** O jeito mais fácil e grátis é o **Google Gemini**: clique em *Obter chave*, crie a chave em https://aistudio.google.com/apikey, cole e clique em *Testar e continuar*. Depois, em Configurações → Inteligência, você também pode usar **ChatGPT Plus** (login na sua conta), **Groq** (grátis), **OpenAI** ou **Anthropic**.
+3. **Voz:** ouça e escolha. A recomendada é a **Kore**. Quando a cota grátis do dia acaba, ela fala com a voz **Francisca** (grátis e ilimitada).
+
+Depois, em **Configurações**, vale preencher:
+- **Seu nome** e **cidade** (clima e alerta de chuva).
+- **Chave do Groq** (grátis), para ela entender sua voz mais rápido.
+
+Tudo pode ser mudado depois em **Configurações**. Suas chaves ficam criptografadas no seu PC.
+
+## 3. Como usar
+### Falar com a Íris
+- Diga **"Íris"** (ou **segure o olho da ilha** meio segundo) e faça o pedido (ex.: *"Íris, toca minha playlist de estudo"*).
+- Ou aperte **Alt + Shift + Espaço** para falar, **Alt + Espaço** para escrever.
+- Para interromper enquanto ela fala, diga "Íris" de novo.
+
+### A ilha (Dynamic Island)
+- Fica no topo da tela, mostrando só o olho da Íris. Na Área de Trabalho ela aparece; com outros programas abertos, **encoste o mouse no topo central** que ela desce.
+- **Clique na ilha** para abrir o painel com todas as seções. O botão de **duas setas** abre a janela completa.
+- Arraste a ilha para mudar de lugar (topo ou rodapé).
+
+### Exemplos de pedidos
+| Você diz | O que acontece |
+|---|---|
+| "Bom dia" | Relatório: hora, clima, tarefas e notícias |
+| "Me lembra de ligar pro João às 15h" | Cria um lembrete |
+| "Adiciona comprar pão nas tarefas" | Cria uma tarefa |
+| "Modo estudo" | Executa a rotina |
+| "Verifica meu PC" | Check-up do computador |
+| "Organiza meus downloads" | Separa arquivos em pastas (dá para desfazer) |
+| "Cola aquele link de ontem" | Busca nos copiados |
+| "O que tem na minha tela?" | Analisa a tela |
+| "Grava a tela" / "para de gravar" | Grava e salva o vídeo |
+| "Onde eu parei?" | Mostra e reabre o que você usava |
+| "Minha música preferida é…" | Ela guarda e toca no fim do relatório |
+
+### Atalhos
+| Atalho | Função |
+|---|---|
+| Alt + Shift + Espaço | Falar |
+| Alt + Espaço | Escrever |
+| Ctrl + Alt + I | Janela completa |
+| Ctrl + Alt + D | Ditado (escreve onde está o cursor) |
+| Ctrl + Alt + S | Recortar a tela e perguntar |
+| Ctrl + Alt + R | Gravar / parar gravação |
+
+Todos podem ser trocados em Configurações → Atalhos.
+
+### Google Agenda (opcional)
+Ilha → **Agenda** (ou Ajustes) → **Conectar Google Agenda**. No Google Agenda pelo computador: ⚙ Configurações → clique na sua agenda → copie o **"Endereço secreto no formato iCal"** e cole na Íris. Seus eventos aparecem no calendário (somente leitura).
+
+## 4. Privacidade
+- Tudo fica no seu PC, em `%APPDATA%\ÍRIS`. Suas chaves são criptografadas pelo Windows.
+- Áudio e textos vão apenas para o provedor de IA que **você** escolheu.
+- "Copiados" não guarda senhas nem chaves; pode ser desligado.
+- Para apagar tudo: desinstale e apague a pasta `%APPDATA%\ÍRIS`.
+
+## 5. Problemas comuns
+- **Ela não me ouve:** confira se o microfone está liberado em Configurações do Windows → Privacidade → Microfone, e se o microfone padrão é o certo.
+- **Voz robótica/diferente:** a cota grátis da voz Kore acabou no dia; ela volta no dia seguinte.
+- **"Escolha um modelo":** vá em Configurações → Inteligência e escolha um modelo da lista.
+- **A ilha sumiu:** encoste o mouse no topo central da tela, ou vá para a Área de Trabalho.
+
+## Novidades da 1.1
+- **Segure o olho para falar:** segure a ilha por meio segundo e ela começa a ouvir.
+- **Mais paciência:** depois de "Íris", ela espera mais você começar e aceita pausas no meio da frase.
+- **Rotinas:** arraste os passos pela alça (⠿) para mudar a ordem.
+- **Foco na ilha:** com o modo foco ligado, a ilha mostra o cronômetro regressivo (■ para parar).
+- **Meu PC → Otimizar tudo:** limpa temporários e lixeira de uma vez (ou diga "otimiza meu PC").
+- **Widget Meu PC:** nota de saúde do computador na área de trabalho.
+- A ilha sempre começa no topo central do monitor principal.
