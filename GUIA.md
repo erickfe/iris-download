@@ -1,7 +1,7 @@
 # Guia da Íris
 
 ## 1. Instalação
-1. Baixe **Iris-Setup.exe** (versão mais recente) em https://github.com/erickfe/iris-download/releases/latest
+1. Baixe o instalador: https://github.com/erickfe/iris-download/releases/latest/download/Iris-Setup.exe
 2. Abra o arquivo. O Windows pode mostrar **"O Windows protegeu o computador"** (o instalador ainda não tem assinatura digital): clique em **Mais informações → Executar assim mesmo**.
 3. Escolha a pasta (ou deixe a padrão) e clique em **Instalar**. Atalhos são criados na Área de Trabalho e no Menu Iniciar.
 4. A Íris abre sozinha e inicia junto com o Windows (dá para desligar em Configurações).
@@ -15,7 +15,7 @@ A Íris procura versões novas sozinha (ao abrir e a cada 4 horas) e baixa em se
 Na primeira vez abre a tela de **Boas-vindas**, em 3 passos:
 1. **Como quer ser chamado:** "senhor", "senhora" ou pelo nome.
 2. **Qual inteligência (IA) usar.** O jeito mais fácil e grátis é o **Google Gemini**: clique em *Obter chave*, crie a chave em https://aistudio.google.com/apikey, cole e clique em *Testar e continuar*. Depois, em Configurações → Inteligência, você também pode usar **ChatGPT Plus** (login na sua conta), **Groq** (grátis), **OpenAI** ou **Anthropic**.
-3. **Voz:** ouça e escolha. A recomendada é a **Kore**. Quando a cota grátis do dia acaba, ela fala com a voz **Francisca** (grátis e ilimitada).
+3. **Voz:** ouça e escolha. A recomendada é a **Kore**. Veja abaixo, em "Como a voz funciona", por que às vezes ela pode falar com outra voz.
 
 Depois, em **Configurações**, vale preencher:
 - **Seu nome** e **cidade** (clima e alerta de chuva).
@@ -64,6 +64,21 @@ Todos podem ser trocados em Configurações → Atalhos.
 ### Google Agenda (opcional)
 Ilha → **Agenda** (ou Ajustes) → **Conectar Google Agenda**. No Google Agenda pelo computador: ⚙ Configurações → clique na sua agenda → copie o **"Endereço secreto no formato iCal"** e cole na Íris. Seus eventos aparecem no calendário (somente leitura).
 
+## Como a voz funciona
+- As vozes **Gemini** (Kore, Aoede, Leda…) são as mais naturais. Elas vêm do Google, levam cerca de 2 segundos e têm uma **cota grátis por dia**.
+- Para a Íris nunca ficar muda, ela usa uma **voz reserva** (Francisca, Antônio ou Thalita — grátis, ilimitadas e instantâneas) quando:
+  1. a cota grátis do dia acabou (volta no dia seguinte);
+  2. a internet ou o Google falharam;
+  3. a opção **Resposta instantânea** está ligada (frases novas saem na reserva para responder mais rápido).
+- Frases que ela já falou ficam guardadas e saem **sempre** na voz escolhida — por isso, no mesmo dia, você pode ouvir as duas vozes.
+- **Quer só a voz escolhida?** Em Configurações → Voz, ligue **Somente a voz escolhida**. Ela nunca troca de voz: se a voz escolhida não estiver disponível naquele momento, a Íris responde só por texto na ilha.
+- As vozes **Neurais** (motor "Neural") são grátis e ilimitadas: escolhendo uma delas, a Íris fala sempre com ela.
+
+## Configurações e desinstalação
+- Botões e chaves salvam na hora. Depois de digitar em um campo (nome, cidade, chaves), clique em **Salvar** no topo de Configurações.
+- **Procurar atualização:** Configurações → Sistema.
+- **Desinstalar:** Configurações → Sistema → **Desinstalar**. Você escolhe se apaga também suas memórias, tarefas e configurações. (Também dá pelo Windows: Configurações → Aplicativos → Íris → Desinstalar.)
+
 ## 4. Privacidade
 - Tudo fica no seu PC, em `%APPDATA%\ÍRIS`. Suas chaves são criptografadas pelo Windows.
 - Áudio e textos vão apenas para o provedor de IA que **você** escolheu.
@@ -75,6 +90,12 @@ Ilha → **Agenda** (ou Ajustes) → **Conectar Google Agenda**. No Google Agend
 - **Voz robótica/diferente:** a cota grátis da voz Kore acabou no dia; ela volta no dia seguinte.
 - **"Escolha um modelo":** vá em Configurações → Inteligência e escolha um modelo da lista.
 - **A ilha sumiu:** encoste o mouse no topo central da tela, ou vá para a Área de Trabalho.
+
+## Novidades da 1.3
+- Ela só começa a ouvir quando você diz **"Íris"** (antes, às vezes ativava sozinha com outros sons).
+- Usa bem menos memória RAM e se mantém estável mesmo ligada por dias.
+- Explicação clara de como a voz funciona e opção **Somente a voz escolhida**.
+- Botão **Salvar** nas Configurações e botão **Desinstalar**.
 
 ## Novidades da 1.2
 - **Atualização automática:** novas versões chegam sozinhas.
