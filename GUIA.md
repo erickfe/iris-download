@@ -75,7 +75,7 @@ Ilha → **Agenda** (ou Ajustes) → **Conectar Google Agenda**. No Google Agend
 - As vozes **Neurais** (motor "Neural") são grátis e ilimitadas: escolhendo uma delas, a Íris fala sempre com ela.
 
 ## Configurações e desinstalação
-- Botões e chaves salvam na hora. Depois de digitar em um campo (nome, cidade, chaves), clique em **Salvar** no topo de Configurações.
+- Nada é salvo até você clicar em **Salvar** no topo de Configurações (ou **Descartar** para desfazer). Se sair com alterações pendentes, a Íris pergunta se você quer salvar.
 - **Procurar atualização:** Configurações → Sistema.
 - **Desinstalar:** Configurações → Sistema → **Desinstalar**. Você escolhe se apaga também suas memórias, tarefas e configurações. (Também dá pelo Windows: Configurações → Aplicativos → Íris → Desinstalar.)
 
