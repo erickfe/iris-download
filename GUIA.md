@@ -1,11 +1,15 @@
-# Guia da Íris 1.1
+# Guia da Íris
 
 ## 1. Instalação
-1. Baixe **Iris-1.1.0-Portatil.exe** em *Releases* e guarde numa pasta (ex.: Documentos). Não precisa instalar.
-2. Dê dois cliques no arquivo. O Windows pode mostrar **"O Windows protegeu o computador"** (o instalador ainda não tem assinatura digital): clique em **Mais informações → Executar assim mesmo**.
-3. A Íris abre e inicia junto com o Windows (dá para desligar em Configurações).
+1. Baixe **Iris-Setup.exe** (versão mais recente) em https://github.com/erickfe/iris-download/releases/latest
+2. Abra o arquivo. O Windows pode mostrar **"O Windows protegeu o computador"** (o instalador ainda não tem assinatura digital): clique em **Mais informações → Executar assim mesmo**.
+3. Escolha a pasta (ou deixe a padrão) e clique em **Instalar**. Atalhos são criados na Área de Trabalho e no Menu Iniciar.
+4. A Íris abre sozinha e inicia junto com o Windows (dá para desligar em Configurações).
 
 > Se o **Controle Inteligente de Aplicativos** do Windows 11 bloquear a instalação, ele precisa estar desligado (Segurança do Windows → Controle de aplicativos e navegador).
+
+### Atualizações automáticas
+A Íris procura versões novas sozinha (ao abrir e a cada 4 horas) e baixa em segundo plano. Quando estiver pronta, aparece na ilha **"Íris X pronta"**: clique em **Reiniciar agora**, ou em **Depois** — aí ela atualiza na próxima vez que for fechada. Suas tarefas, memórias e configurações são mantidas.
 
 ## 2. Primeira configuração (2 minutos)
 Na primeira vez abre a tela de **Boas-vindas**, em 3 passos:
@@ -71,6 +75,10 @@ Ilha → **Agenda** (ou Ajustes) → **Conectar Google Agenda**. No Google Agend
 - **Voz robótica/diferente:** a cota grátis da voz Kore acabou no dia; ela volta no dia seguinte.
 - **"Escolha um modelo":** vá em Configurações → Inteligência e escolha um modelo da lista.
 - **A ilha sumiu:** encoste o mouse no topo central da tela, ou vá para a Área de Trabalho.
+
+## Novidades da 1.2
+- **Atualização automática:** novas versões chegam sozinhas.
+- Agora com **instalador** (atalhos na Área de Trabalho e no Menu Iniciar).
 
 ## Novidades da 1.1
 - **Segure o olho para falar:** segure a ilha por meio segundo e ela começa a ouvir.

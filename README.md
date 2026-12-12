@@ -3,6 +3,6 @@
 Assistente pessoal de inteligência artificial para Windows.
 
 ## ⬇️ Baixar
-Clique aqui: **[Baixar a Íris 1.1](https://github.com/erickfe/iris-download/releases/latest/download/Iris-1.1.0-Portatil.exe)**
+Clique aqui: **[Baixar a Íris](https://github.com/erickfe/iris-download/releases/latest/download/Iris-Setup-1.2.0.exe)** (ou escolha o `Iris-Setup` mais recente em [Releases](https://github.com/erickfe/iris-download/releases/latest))
 
-Depois é só abrir o arquivo (não precisa instalar). Veja o passo a passo no **[Guia](GUIA.md)**.
+Abra o arquivo e clique em Instalar. Depois disso, a Íris se atualiza sozinha. Veja o passo a passo no **[Guia](GUIA.md)**.
