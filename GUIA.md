@@ -11,6 +11,14 @@
 ### Atualizações automáticas
 A Íris procura versões novas sozinha (ao abrir e a cada 4 horas) e baixa em segundo plano. Quando estiver pronta, aparece na ilha **"Íris X pronta"**: clique em **Reiniciar agora**, ou em **Depois** — aí ela atualiza na próxima vez que for fechada. Suas tarefas, memórias e configurações são mantidas.
 
+## Ativação (primeira vez)
+Ao abrir a Íris pela primeira vez aparece a tela **Ative a sua Íris**:
+1. Digite o **e-mail usado na compra**.
+2. Digite o **código do pedido**, que está no e-mail "Compra aprovada" da Kiwify (ou em Minhas compras na Kiwify).
+3. Clique em **Ativar**. Pronto, ela reinicia liberada.
+
+Cada licença funciona em até **2 computadores**. Sem internet ela continua funcionando por até 7 dias. Se trocar de computador e der limite, fale com o suporte para liberar.
+
 ## 2. Primeira configuração (2 minutos)
 Na primeira vez abre a tela de **Boas-vindas**, em 3 passos:
 1. **Como quer ser chamado:** "senhor", "senhora" ou pelo nome.
@@ -90,6 +98,10 @@ Ilha → **Agenda** (ou Ajustes) → **Conectar Google Agenda**. No Google Agend
 - **Voz robótica/diferente:** a cota grátis da voz Kore acabou no dia; ela volta no dia seguinte.
 - **"Escolha um modelo":** vá em Configurações → Inteligência e escolha um modelo da lista.
 - **A ilha sumiu:** encoste o mouse no topo central da tela, ou vá para a Área de Trabalho.
+
+## Novidades da 1.5
+- Ativação com o e-mail da compra e o código do pedido.
+- Importar pack de rotinas.
 
 ## Novidades da 1.3
 - Ela só começa a ouvir quando você diz **"Íris"** (antes, às vezes ativava sozinha com outros sons).
