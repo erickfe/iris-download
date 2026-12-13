@@ -17,7 +17,7 @@ Ao abrir a Íris pela primeira vez aparece a tela **Ative a sua Íris**:
 2. Digite o **código do pedido**, que está no e-mail "Compra aprovada" da Kiwify (ou em Minhas compras na Kiwify).
 3. Clique em **Ativar**. Pronto, ela reinicia liberada.
 
-Cada licença funciona em até **2 computadores**. Sem internet ela continua funcionando por até 7 dias. Se trocar de computador e der limite, fale com o suporte para liberar.
+Cada licença funciona em até **2 computadores**. Sem internet ela continua funcionando por até 7 dias. Se trocar de computador e der limite, fale com o suporte para liberar: efdarkstudio+iris@gmail.com
 
 ## 2. Primeira configuração (2 minutos)
 Na primeira vez abre a tela de **Boas-vindas**, em 3 passos:
